@@ -1,5 +1,5 @@
-# Campaign data (personal/private)
-campaigns/
+# Campaign saves are committed so they survive; only the "current campaign" pointer stays local
+campaigns/.active
 
 # Claude Code settings
 .claude/
